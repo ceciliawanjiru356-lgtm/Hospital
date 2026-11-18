@@ -1,0 +1,70 @@
+h1 {
+    color: black;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+.hero {
+    background-color: pink;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.auth-wrapper {
+    display: flex;
+    justify-content: center;   /* horizontal centre */
+    align-items: center;       /* vertical centre */
+    min-height: calc(100vh - 80px);  /* 80px ≈ your navbar height; adjust to match */
+    padding: 1rem;
+    box-sizing: border-box;
+    background-color: pink;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 380px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    
+}
+
+.auth-card h1 {
+    margin: 0 0 1.5rem;
+    text-align: center;
+    font-size: 1.6rem;
+    color: #111827;
+}
+
+
+
+.form-group {
+    margin-bottom: 1.1rem;
+}
+
+.form-group label {
+    display: flex;
+    margin-bottom: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
